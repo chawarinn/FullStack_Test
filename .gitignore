@@ -1,0 +1,47 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+
+# Local env files
+.env
+.env.*
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+pglite-debug.log
+
+# Firebase files
+.firebase/
+.firebaserc
+firebase-debug.log
+
+# Vite cache
+.vite/
+
+# macOS system files
+.DS_Store
+Icon?
+
+# VS Code settings (optional)
+.vscode/
+
+# Coverage reports
+coverage/
+
+# Optional: OS generated files
+Thumbs.db
+ehthumbs.db
+
+# Optional: Dependency directories from some tools
+jspm_packages/
+
+# Optional: Editor project files
+.idea/
+*.sublime-project
+*.sublime-workspace
